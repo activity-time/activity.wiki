@@ -1,5 +1,5 @@
 В дальнейшем планируем добавить в путь  api и номер борки - "/api/v0.1"
-http://localhost:8080/actions/{id}
+http://localhost:8080/actions/{id} ->
 http://localhost:8080/api/v0.1/actions/{id}
 
 Действия:
